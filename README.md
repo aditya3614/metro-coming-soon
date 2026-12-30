@@ -4,10 +4,10 @@ Animated pages for designs.aadityadave.com. Next.js, Tailwind CSS, TypeScript.
 
     npm run dev
 
-- `app/<design>/page.tsx`: the route
+- `app/page.tsx`: the page, at `/`
 - `designs/<design>/`: everything that design needs
 
-## Metro (`/metro`)
+## Metro
 
 A steel train crosses a dark station as you scroll and uncovers a billboard.
 
